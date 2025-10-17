@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student13\\Desktop\\MyProjects\\Ajax-Project\\Ajax-Homework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D4D3075-052F-4843-A9CE-7245D17186A7}|Ajax-Homework\\Ajax-Homework.csproj|c:\\users\\student13\\desktop\\myprojects\\ajax-project\\ajax-homework\\ajax-homework\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2D4D3075-052F-4843-A9CE-7245D17186A7}|Ajax-Homework\\Ajax-Homework.csproj|solutionrelative:ajax-homework\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D4D3075-052F-4843-A9CE-7245D17186A7}|Ajax-Homework\\Ajax-Homework.csproj|c:\\users\\student13\\desktop\\myprojects\\ajax-project\\ajax-homework\\ajax-homework\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D4D3075-052F-4843-A9CE-7245D17186A7}|Ajax-Homework\\Ajax-Homework.csproj|solutionrelative:ajax-homework\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "script.js",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\Ajax-Project\\Ajax-Homework\\Ajax-Homework\\script.js",
+              "RelativeDocumentMoniker": "Ajax-Homework\\script.js",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\Ajax-Project\\Ajax-Homework\\Ajax-Homework\\script.js*",
+              "RelativeToolTip": "Ajax-Homework\\script.js*",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-15T11:16:19.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Student13\\Desktop\\MyProjects\\Ajax-Project\\Ajax-Homework\\Ajax-Homework\\index.html",
+              "RelativeDocumentMoniker": "Ajax-Homework\\index.html",
+              "ToolTip": "C:\\Users\\Student13\\Desktop\\MyProjects\\Ajax-Project\\Ajax-Homework\\Ajax-Homework\\index.html",
+              "RelativeToolTip": "Ajax-Homework\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-15T11:15:13.589Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
